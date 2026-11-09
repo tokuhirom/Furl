@@ -1,6 +1,8 @@
 Revision history for Perl module Furl
 
 {{$NEXT}}
+
+3.16 2026-11-06T10:22:58Z
     - [SECURITY] Fix memory exhaustion via unbounded decompression of gzip/deflate
       responses, a.k.a. "zip bomb" (CVE-2026-65059) (#139, robrwo++)
     - Add max_decompressed_size option to limit the size of a decoded response body.

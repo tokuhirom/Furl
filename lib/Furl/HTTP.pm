@@ -4,7 +4,7 @@ use warnings;
 use base qw/Exporter/;
 use 5.008001;
 
-our $VERSION = '3.15';
+our $VERSION = '3.16';
 
 use Carp ();
 use Furl::ConnectionCache;
@@ -1083,7 +1083,7 @@ sub match_no_proxy {
 1;
 __END__
 
-=for stopwords sockaddr
+=for stopwords sockaddr MiB
 
 =encoding utf8
 

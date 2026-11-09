@@ -6,7 +6,7 @@ use Furl::HTTP;
 use Furl::Request;
 use Furl::Response;
 use Carp ();
-our $VERSION = '3.15';
+our $VERSION = '3.16';
 
 use 5.008001;
 
@@ -124,6 +124,8 @@ sub request {
 __END__
 
 =encoding utf8
+
+=for stopwords MiB
 
 =head1 NAME
 

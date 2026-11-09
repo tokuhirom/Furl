@@ -4,13 +4,13 @@
       "Tokuhiro Matsuno <tokuhirom@gmail.com>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.28, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "Furl",
    "no_index" : {
@@ -119,11 +119,13 @@
          "web" : "https://github.com/tokuhirom/Furl"
       }
    },
-   "version" : "3.15",
+   "version" : "3.16",
    "x_contributors" : [
       "Audrey Tang <audreyt@audreyt.org>",
       "Breno G. de Oliveira <garu@cpan.org>",
+      "Claude <noreply@anthropic.com>",
       "Debabrata Deka <60925700+ddeka2910@users.noreply.github.com>",
+      "Ed Sabol <esabol@users.noreply.github.com>",
       "Fuji Goro <fuji.goro@dena.jp>",
       "Fuji, Goro <g.psy.va@gmail.com>",
       "Fuji, Goro <gfuji@cpan.org>",
@@ -135,6 +137,7 @@
       "Keiji, Yoshimi <walf443@gmail.com>",
       "Masahiro Nagano <kazeburo@gmail.com>",
       "Neil Bowers <neil@bowers.com>",
+      "Robert Rothenberg <rrwo@cpansec.org>",
       "Shohei YOSHIDA <syohex@gmail.com>",
       "Shoichi Kaji <skaji@cpan.org>",
       "Slaven Rezic <slaven@rezic.de>",
