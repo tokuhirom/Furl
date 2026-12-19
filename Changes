@@ -1,6 +1,7 @@
 Revision history for Perl module Furl
 
 {{$NEXT}}
+    - Document the X-Internal-Response header for telling connection errors from real 500 responses (#127)
     - Document that a file handle passed as content should be opened in binary mode (#89)
     - Require perl 5.24 or later (the minimum version supported by the Perl toolchain)
 
