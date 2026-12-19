@@ -1,6 +1,8 @@
 Revision history for Perl module Furl
 
 {{$NEXT}}
+    - Fix the documentation of Furl::HTTP#request: it does not accept an HTTP::Request object (#85, aereal++)
+    - Fix proxy tests with IPv6-enabled HTTP::Proxy (#116, gregoa++)
     - Return an internal 500 response instead of dying when an IDN host name cannot be converted to ASCII (#33)
     - Document the X-Internal-Response header for telling connection errors from real 500 responses (#127)
     - Document that a file handle passed as content should be opened in binary mode (#89)

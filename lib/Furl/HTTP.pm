@@ -1277,12 +1277,6 @@ Overrides the instance-wide C<max_decompressed_size> given to C<new> for this re
 
 =back
 
-The C<request()> method assumes the first argument to be an instance
-of C<HTTP::Request> if the arguments are an odd number:
-
-    my $req = HTTP::Request->new(...);
-    my @res = $furl->request($req); # allowed
-
 You must encode all the queries or this method will die, saying
 C<Wide character in ...>.
 
