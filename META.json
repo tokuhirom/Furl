@@ -75,7 +75,7 @@
             "Scalar::Util" : "0",
             "Socket" : "0",
             "Time::HiRes" : "0",
-            "perl" : "5.008001"
+            "perl" : "5.024"
          },
          "suggests" : {
             "HTTP::Headers" : "0",
