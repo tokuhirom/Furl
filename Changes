@@ -1,6 +1,7 @@
 Revision history for Perl module Furl
 
 {{$NEXT}}
+    - Document that a file handle passed as content should be opened in binary mode (#89)
     - Require perl 5.24 or later (the minimum version supported by the Perl toolchain)
 
 3.16 2026-11-06T10:22:58Z
