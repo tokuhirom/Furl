@@ -1,4 +1,4 @@
-requires 'perl', 5.008_001;
+requires 'perl', '5.024';
 
 requires 'HTTP::Parser::XS' => 0.11;
 requires 'Mozilla::CA';
