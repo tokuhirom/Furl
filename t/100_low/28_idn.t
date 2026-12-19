@@ -60,4 +60,19 @@ test_uses_idn(
     desc    => 'in underscore',
 );
 
+subtest 'conversion error returns an internal response' => sub {
+    my $furl = Furl::HTTP->new(timeout => 0.3);
+    no warnings 'redefine';
+    local *Net::IDN::Encode::domain_to_ascii = sub { die "label too long\n" };
+    my (undef, $code, $msg, $headers, $content) = $furl->request(
+        port       => 80,
+        path_query => '/',
+        host       => '例え.テスト',
+    );
+    is $code, 500, 'status';
+    like $content, qr/Cannot convert host name to ASCII \(IDN\): label too long/, 'content';
+    my %h = @$headers;
+    is $h{'X-Internal-Response'}, 1, 'X-Internal-Response';
+};
+
 done_testing;

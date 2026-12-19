@@ -260,7 +260,12 @@ sub request {
     if ($host =~ /[^A-Za-z0-9._-]/) {
         _requires('Net/IDN/Encode.pm',
             'Internationalized Domain Name (IDN)');
-        $host = Net::IDN::Encode::domain_to_ascii($host);
+        my $ascii_host = eval { Net::IDN::Encode::domain_to_ascii($host) };
+        unless (defined $ascii_host) {
+            (my $err = $@) =~ s/ at \S+ line \d+\.?\n?\z//;
+            return $self->_r500("Cannot convert host name to ASCII (IDN): $err");
+        }
+        $host = $ascii_host;
     }
 
     my $proxy = $self->{proxy};
