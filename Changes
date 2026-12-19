@@ -3,6 +3,7 @@ Revision history for Perl module Furl
 {{$NEXT}}
     - Fix the documentation of Furl::HTTP#request: it does not accept an HTTP::Request object (#85, aereal++)
     - Fix proxy tests with IPv6-enabled HTTP::Proxy (#116, gregoa++)
+    - Document the X-Internal-Response header for telling connection errors from real 500 responses (#127)
     - Document that a file handle passed as content should be opened in binary mode (#89)
     - Require perl 5.24 or later (the minimum version supported by the Perl toolchain)
 
