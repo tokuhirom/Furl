@@ -39,22 +39,34 @@ on test => sub {
 };
 
 on develop => sub {
+    # Optional modules used by tests (via Test::Requires), so that
+    # `cpanm --installdeps --with-develop .` runs every test before a release.
+    requires 'Compress::Raw::Zlib';
+    requires 'HTTP::Body';
+    requires 'HTTP::CookieJar';
+    requires 'HTTP::Headers';
+    requires 'HTTP::Proxy';
+    requires 'HTTP::Request';
+    requires 'HTTP::Response';
+    requires 'IO::Callback';
+    requires 'IO::Socket::SSL';
+    requires 'Net::DNS::Lite';
+    requires 'Net::IDN::Encode';
+    requires 'Plack';
+    requires 'Plack::Middleware::Deflater';
+    requires 'Starlet';
+    requires 'Test::Fake::HTTPD';
+    requires 'Test::LeakTrace';
+    requires 'URI';
+
+    # For benchmarks under author/
     suggests 'Child';
     suggests 'Getopt::Long';
     suggests 'HTTP::Lite';
     suggests 'LWP::UserAgent';
-    suggests 'Plack::Loader';
     suggests 'Starman';
-    suggests 'Test::More';
-    suggests 'Test::Requires';
-    suggests 'Test::TCP';
-    suggests 'URI';
     suggests 'WWW::Curl::Easy', '4.14';
-    suggests 'IO::Callback';
     suggests 'autodie';
     suggests 'parent';
-    suggests 'Net::IDN::Encode';
-    suggests 'Test::LeakTrace';
-    suggests 'Net::DNS::Lite';
 };
 
