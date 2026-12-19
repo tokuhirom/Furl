@@ -995,7 +995,6 @@ sub _r500 {
         [
             'Content-Length' => length($message),
             'X-Internal-Response' => 1,
-            # XXX ^^ EXPERIMENTAL header. Do not depend to this.
         ], $message
     );
 }
@@ -1252,6 +1251,11 @@ HTTP request headers. e.g. C<< headers => [ 'Accept-Encoding' => 'gzip' ] >>.
 =item content : Str | ArrayRef[Str] | HashRef[Str] | FileHandle
 
 Content to request.
+
+If you pass a file handle, open it in binary mode (e.g. C<< open my $fh, '<:raw', $file >>).
+Otherwise, on Windows, the CRLF line endings are translated while reading,
+and the request body becomes shorter than the C<Content-Length> calculated
+from the file size.
 
 =item write_file : FileHandle
 
