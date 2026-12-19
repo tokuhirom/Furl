@@ -27,6 +27,6 @@ jobs:
         with:
           perl-version: ${{ matrix.perl }}
       - name: Install Dependencies
-        run: cpanm --notest --with-recommends --with-suggests --installdeps .
+        run: cpanm --notest --with-develop --with-recommends --installdeps .
       - name: Run Tests
         run: prove -lr t
