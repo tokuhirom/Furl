@@ -995,7 +995,6 @@ sub _r500 {
         [
             'Content-Length' => length($message),
             'X-Internal-Response' => 1,
-            # XXX ^^ EXPERIMENTAL header. Do not depend to this.
         ], $message
     );
 }
