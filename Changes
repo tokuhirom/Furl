@@ -2,6 +2,7 @@ Revision history for Perl module Furl
 
 {{$NEXT}}
     - Return an internal 500 response instead of dying when an IDN host name cannot be converted to ASCII (#33)
+    - Document that a file handle passed as content should be opened in binary mode (#89)
     - Require perl 5.24 or later (the minimum version supported by the Perl toolchain)
 
 3.16 2026-11-06T10:22:58Z

@@ -1253,6 +1253,11 @@ HTTP request headers. e.g. C<< headers => [ 'Accept-Encoding' => 'gzip' ] >>.
 
 Content to request.
 
+If you pass a file handle, open it in binary mode (e.g. C<< open my $fh, '<:raw', $file >>).
+Otherwise, on Windows, the CRLF line endings are translated while reading,
+and the request body becomes shorter than the C<Content-Length> calculated
+from the file size.
+
 =item write_file : FileHandle
 
 If this parameter is set, the response content will be saved here instead of in the response object.
