@@ -127,7 +127,7 @@
          "web" : "https://github.com/tokuhirom/Furl"
       }
    },
-   "version" : "3.16",
+   "version" : "3.17",
    "x_contributors" : [
       "Audrey Tang <audreyt@audreyt.org>",
       "Breno G. de Oliveira <garu@cpan.org>",
@@ -149,9 +149,12 @@
       "Shohei YOSHIDA <syohex@gmail.com>",
       "Shoichi Kaji <skaji@cpan.org>",
       "Slaven Rezic <slaven@rezic.de>",
+      "Tokuhiro Matsuno <to-matsuno@sakura.ad.jp>",
       "Toshio Ito <debug.ito@gmail.com>",
       "Yasuhiro Matsumoto <mattn.jp@gmail.com>",
+      "aereal <aereal@aereal.org>",
       "bayashi <bayashi@cpan.org>",
+      "gregor herrmann <gregoa@debian.org>",
       "ikasam_a <masaki.nakagawa@gmail.com>",
       "itchyny <itchyny@hatena.ne.jp>",
       "kimoto <peerler@gmail.com>",

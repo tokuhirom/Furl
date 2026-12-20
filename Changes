@@ -1,6 +1,8 @@
 Revision history for Perl module Furl
 
 {{$NEXT}}
+
+3.17 2026-12-19T17:08:24Z
     - Fix the documentation of Furl::HTTP#request: it does not accept an HTTP::Request object (#85, aereal++)
     - Fix proxy tests with IPv6-enabled HTTP::Proxy (#116, gregoa++)
     - Return an internal 500 response instead of dying when an IDN host name cannot be converted to ASCII (#33)
